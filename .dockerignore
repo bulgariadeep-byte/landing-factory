@@ -1,0 +1,10 @@
+backend/.env
+backend/*.log
+backend/leads.db
+backups/
+snapshots/
+exports/
+__pycache__/
+*.pyc
+*.bak
+.git/

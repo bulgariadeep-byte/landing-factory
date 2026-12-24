@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مقارنة الحسابات والخدمات للقادمين الجدد إلى بولندا</title>
+  <meta name="description" content="دليل مقارنة نظيف ومتوافق مع العروض المالية للوافدين الجدد في بولندا." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #059669;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: rgba(15,23,42,.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Tajawal', system-ui, sans-serif;
+      background:
+        radial-gradient(900px 420px at 85% -5%, color-mix(in srgb, var(--primary) 24%, transparent), transparent 60%),
+        radial-gradient(700px 380px at 10% 10%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { width: min(1120px, 92%); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 78%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 16px; }
+    .brand { font-weight: 900; font-size: 1.2rem; letter-spacing: -.01em; display: flex; align-items: center; gap: 8px; }
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--accent)); box-shadow: 0 0 12px var(--primary); }
+    .nav-links { display: flex; align-items: center; gap: 18px; }
+    .nav-links a.link { color: var(--muted); text-decoration: none; font-weight: 600; font-size: .95rem; transition: color .15s; }
+    .nav-links a.link:hover { color: var(--text); }
+    .hero { padding: 76px 0 46px; text-align: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 16px; border-radius: 999px;
+      font-size: .86rem; font-weight: 700;
+      color: var(--accent);
+      border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      margin-bottom: 20px;
+    }
+    .badge.small { font-size: .78rem; padding: 5px 12px; margin-bottom: 12px; }
+    h1 {
+      font-size: clamp(2.1rem, 5.4vw, 3.6rem);
+      font-weight: 900; line-height: 1.2;
+      max-width: 860px; margin: 0 auto 18px;
+      background: linear-gradient(135deg, var(--text) 35%, color-mix(in srgb, var(--primary) 65%, var(--accent)));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .subtitle { color: var(--muted); font-size: 1.12rem; max-width: 680px; margin: 0 auto 30px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 42px; }
+    .btn-primary, .btn-secondary, .btn-sm {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; font-weight: 700; cursor: pointer;
+      border: none; border-radius: 14px; transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), color-mix(in srgb, var(--primary) 72%, var(--accent)));
+      color: #fff; padding: 14px 30px; font-size: 1.02rem;
+      box-shadow: 0 10px 28px color-mix(in srgb, var(--primary) 34%, transparent);
+    }
+    .btn-primary.full { width: 100%; }
+    .btn-secondary {
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--border); padding: 14px 24px; font-size: 1rem;
+    }
+    .btn-sm { background: var(--primary); color: #fff; padding: 9px 16px; font-size: .9rem; border-radius: 10px; }
+    .btn-primary:hover, .btn-secondary:hover, .btn-sm:hover { transform: translateY(-2px); opacity: .96; }
+    .stats-bar {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px; max-width: 780px; margin: 0 auto;
+      padding: 18px; border-radius: 20px;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 40px rgba(0,0,0,.12);
+    }
+    .stat-val { font-size: 1.5rem; font-weight: 900; color: var(--text); }
+    .stat-lbl { font-size: .88rem; color: var(--muted); }
+    .section { padding: 56px 0; }
+    .sec-head { text-align: center; margin-bottom: 30px; }
+    .sec-head h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); font-weight: 800; }
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); }
+    .card, .form-card {
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 20px; padding: 26px;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--primary) 50%, var(--border)); box-shadow: 0 18px 36px rgba(0,0,0,.14); }
+    .icon-box {
+      width: 50px; height: 50px; border-radius: 14px;
+      display: grid; place-items: center; font-size: 1.5rem; margin-bottom: 14px;
+      background: color-mix(in srgb, var(--primary) 16%, transparent);
+      border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+    }
+    .card h3 { margin-bottom: 8px; font-size: 1.15rem; font-weight: 800; }
+    .card p, .muted { color: var(--muted); }
+    .price-card { position: relative; display: flex; flex-direction: column; gap: 10px; }
+    .price-card.featured { border-color: var(--primary); box-shadow: 0 20px 44px color-mix(in srgb, var(--primary) 22%, transparent); }
+    .pop-pill { position: absolute; top: 16px; inset-inline-end: 16px; font-size: .75rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: var(--primary); color: #fff; }
+    .price-val { font-size: 2rem; font-weight: 900; }
+    .price-list { list-style: none; display: grid; gap: 6px; margin: 8px 0 14px; color: var(--muted); }
+    .stars { color: #fbbf24; letter-spacing: 2px; margin-bottom: 10px; }
+    .quote { font-size: 1rem; color: var(--text); margin-bottom: 12px; }
+    .author { font-weight: 700; color: var(--accent); font-size: .92rem; }
+    .steps { display: grid; gap: 16px; max-width: 760px; margin: 0 auto; }
+    .step {
+      display: flex; gap: 16px; align-items: flex-start;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 20px;
+    }
+    .step-num {
+      flex: 0 0 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff; display: grid; place-items: center; font-weight: 900; font-size: 1.05rem;
+    }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; min-width: 640px; }
+    th, td { padding: 15px 18px; text-align: start; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-size: .9rem; background: color-mix(in srgb, var(--primary) 6%, transparent); }
+    .faq { max-width: 780px; margin: 0 auto; display: grid; gap: 12px; }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px; }
+    .faq-item summary { font-weight: 700; cursor: pointer; list-style: none; }
+    .faq-item p { color: var(--muted); margin-top: 10px; }
+    .form-card { max-width: 580px; margin: 0 auto; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.18); }
+    .form-card form { display: grid; gap: 13px; margin-top: 18px; text-align: start; }
+    input, textarea {
+      width: 100%; padding: 13px 16px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg); color: var(--text);
+      font-family: inherit; font-size: 1rem; outline: none; transition: border-color .15s;
+    }
+    input:focus, textarea:focus { border-color: var(--primary); }
+    .form-msg { margin-top: 12px; color: var(--accent); font-weight: 700; text-align: center; }
+    .wa-fab {
+      position: fixed; bottom: 20px; inset-inline-end: 20px; z-index: 30;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: #25d366; color: #fff; font-size: 1.65rem;
+      display: grid; place-items: center; text-decoration: none;
+      box-shadow: 0 12px 28px rgba(37,211,102,.42);
+      transition: transform .18s ease;
+    }
+    .wa-fab:hover { transform: scale(1.08); }
+    footer { border-top: 1px solid var(--border); padding: 30px 0 42px; text-align: center; color: var(--muted); font-size: .92rem; }
+    @media (max-width: 640px) {
+      .nav-links a.link { display: none; }
+      .hero { padding: 48px 0 32px; }
+    }
+    .brand-logo { width: 32px; height: 32px; border-radius: 9px; object-fit: cover; border: 1px solid rgba(15,23,42,.10); }
+    .hero-media { max-width: 760px; margin: 0 auto 36px; border-radius: 22px; overflow: hidden; border: 1px solid rgba(15,23,42,.10); background: #ffffff; box-shadow: 0 24px 64px -20px rgba(0,0,0,.5); }
+    .hero-media img { display: block; width: 100%; max-height: 440px; object-fit: cover; }
+  </style>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مقارنة الحسابات والخدمات للقادمين الجدد إلى بولندا" />
+  <meta property="og:description" content="دليل مقارنة نظيف ومتوافق مع العروض المالية للوافدين الجدد في بولندا." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="مقارنة الحسابات والخدمات للقادمين الجدد إلى بولندا" />
+  <meta name="twitter:description" content="دليل مقارنة نظيف ومتوافق مع العروض المالية للوافدين الجدد في بولندا." />
+  
+  
+  
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="brand-dot"></span>دليل بولندا الذكي</div>
+      <div class="nav-links">
+        <a class="link" href="#features">المزايا</a>
+        
+        <a class="link" href="#faq">الأسئلة</a>
+        <a class="btn-sm" href="#compare">شاهد المقارنة</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">محدّث لعام 2026</span>
+      <h1>أول خطواتك المالية في بولندا بدون تعقيد</h1>
+      <p class="subtitle">مقارنة واضحة لأهم خيارات الحسابات البنكية وشرائح الاتصال وخدمات التحويل للقادمين الجدد.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#compare">شاهد المقارنة</a>
+        
+      </div>
+      
+      <div class="stats-bar"><div class="stat"><div class="stat-val">⚡ سريع</div><div class="stat-lbl">استجابة وتوصيل فوري</div></div><div class="stat"><div class="stat-val">98%</div><div class="stat-lbl">رضا العملاء</div></div><div class="stat"><div class="stat-val">24/7</div><div class="stat-lbl">دعم عبر واتساب</div></div></div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="sec-head"><h2>ما الذي نقدّمه لك؟</h2></div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon-box">🏦</div>
+          <h3>مقارنة شفافة</h3>
+          <p>عرض الرسوم والمتطلبات الحقيقية لكل حساب بوضوح.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">📱</div>
+          <h3>سهل على الهاتف</h3>
+          <p>خطوات مختصرة ومصممة للفتح السريع من الجوال.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box">🧭</div>
+          <h3>موجّه للقادمين الجدد</h3>
+          <p>يركّز على الخدمات المتاحة للأجانب والطلاب.</p>
+        </article></div>
+    </section>
+
+    
+
+    
+    
+        <section id="compare" class="section">
+          <div class="sec-head"><h2>جدول مقارنة سريع (نموذج تجريبي)</h2></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>الخيار</th><th>أبرز ميزة</th><th>التكلفة/الرسوم</th><th>الأنسب لـ</th><th>الرابط</th></tr>
+              </thead>
+              <tbody>
+            <tr>
+              <td><strong>خيار بنكي A</strong></td>
+              <td>تطبيق بالإنجليزية</td>
+              <td>0 PLN شهرياً*</td>
+              <td>الاستخدام اليومي</td>
+              <td><a class="btn-sm" href="#compare" rel="sponsored nofollow noopener" target="_blank">التفاصيل</a></td>
+            </tr>
+            <tr>
+              <td><strong>خيار بنكي B</strong></td>
+              <td>فتح سريع بالإنترنت</td>
+              <td>0 PLN للشباب*</td>
+              <td>الطلاب والوافدون</td>
+              <td><a class="btn-sm" href="#compare" rel="sponsored nofollow noopener" target="_blank">التفاصيل</a></td>
+            </tr>
+            <tr>
+              <td><strong>خدمة تحويل C</strong></td>
+              <td>تحويلات دولية واضحة</td>
+              <td>حسب العملة</td>
+              <td>إرسال المال للخارج</td>
+              <td><a class="btn-sm" href="#compare" rel="sponsored nofollow noopener" target="_blank">التفاصيل</a></td>
+            </tr></tbody>
+            </table>
+          </div>
+        </section>
+    
+    
+        <section id="lead-form" class="section">
+          <div class="form-card">
+            <span class="badge small">محدّث لعام 2026</span>
+            <h2>هل تريد دليلاً مخصصاً لوضعك؟</h2>
+            <p class="muted">أرسل استفسارك وسنرشدك للخطوات الصحيحة.</p>
+            <form action="/api/leads" method="POST" onsubmit="return handleLead(event)">
+              <input type="hidden" name="slug" value="compare-poland" />
+              <input type="text" name="name" placeholder="الاسم الكامل" required />
+              <input type="tel" name="phone" placeholder="رقم الهاتف أو واتساب" required />
+              <textarea name="note" rows="3" placeholder="ملاحظة أو طلب خاص (اختياري)"></textarea>
+              <button type="submit" class="btn-primary full">إرسال</button>
+            </form>
+            <div id="form-msg" class="form-msg" aria-live="polite"></div>
+          </div>
+        </section>
+
+    <section id="faq" class="section"><div class="sec-head"><h2>الأسئلة الشائعة</h2></div><div class="faq">
+        <details class="faq-item">
+          <summary>هل الروابط إعلانية أو إحالية؟</summary>
+          <p>قد تحتوي بعض الروابط على إحالات تساعد في دعم تشغيل الدليل مجاناً دون أي تكلفة إضافية عليك.</p>
+        </details></div></section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 دليل بولندا الذكي — نموذج مقارنة نظيف</div>
+  </footer>
+  
+
+  <script>
+    const __LF_SLUG__ = "compare-poland";
+    function trackFactoryEvent(eventType, meta) {
+      const payload = JSON.stringify({ slug: __LF_SLUG__, event_type: eventType, meta: meta || '' });
+      try {
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon('/api/event', new Blob([payload], { type: 'application/json' }));
+        } else {
+          fetch('/api/event', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true });
+        }
+      } catch (e) {}
+    }
+    window.addEventListener('DOMContentLoaded', function() {
+      trackFactoryEvent('view', location.pathname);
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(el) {
+        el.addEventListener('click', function() { trackFactoryEvent('whatsapp_click', el.href); });
+      });
+      document.querySelectorAll('.btn-primary, .btn-sm').forEach(function(el) {
+        el.addEventListener('click', function() { trackFactoryEvent('cta_click', (el.textContent || '').trim().slice(0, 60)); });
+      });
+    });
+
+    async function handleLead(e) {
+      e.preventDefault();
+      const form = e.target;
+      const msg = document.getElementById('form-msg');
+      const btn = form.querySelector('button[type="submit"]');
+      const endpoint = form.getAttribute('action') || '/api/leads';
+      const payload = {
+        slug: form.slug ? form.slug.value : __LF_SLUG__,
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        note: form.note ? form.note.value.trim() : '',
+        page_url: location.href
+      };
+      if (btn) btn.disabled = true;
+      msg.textContent = 'جاري إرسال طلبك...';
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (res.ok && data.ok) {
+          msg.textContent = data.message || 'تم استلام طلبك بنجاح!';
+          form.reset();
+          if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch(e) {} }
+        } else {
+          msg.textContent = data.detail || 'تعذر إرسال الطلب، حاول مرة أخرى.';
+        }
+      } catch (err) {
+        msg.textContent = 'تعذر الاتصال بالخادم الآن. استخدم زر واتساب.';
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+      return false;
+    }
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(el => el.addEventListener('click', () => { if (typeof fbq === 'function') { try { fbq('track', 'Contact'); } catch(e) {} } }));
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Secrets & environment
+.env
+backend/.env
+*.env
+
+# Database & runtime data
+*.db
+*.db-wal
+*.db-shm
+backend/leads.db*
+backups/
+snapshots/
+exports/
+backend/pids/
+*.log
+backend/*.log
+
+# User uploaded assets & generated backups
+dist/assets/
+*.bak
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
